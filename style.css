@@ -3891,3 +3891,20 @@ p {
   0%, 20% { left: -100%; }
   75%, 100% { left: 150%; }
 }
+</div>
+.achievement-special-grid {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 100%;
+  margin: 40px auto 0;
+}
+
+.achievement-special {
+  width: 100%;
+  max-width: 520px;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+</div>
