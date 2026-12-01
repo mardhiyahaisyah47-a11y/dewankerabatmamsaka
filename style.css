@@ -4136,4 +4136,62 @@ p {
 
 @media (prefers-reduced-motion: reduce) {
   .achievement-special::after { animation: none; }
+} 
+/* JUARA UMUM GLOW CARD */
+.achievement-special {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--gold-light);
+  background: linear-gradient(135deg, #493323, #35251b, #493323);
+  box-shadow:
+    0 0 12px rgba(213,177,116,0.4),
+    0 0 25px rgba(213,177,116,0.2);
+  animation: goldGlow 2s ease-in-out infinite alternate;
+}
+
+.achievement-special::after {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -100%;
+  width: 50%;
+  height: 200%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255,255,220,0.35),
+    transparent
+  );
+  transform: rotate(25deg);
+  animation: goldShine 3s infinite;
+  pointer-events: none;
+}
+
+.achievement-special .achievement-medal,
+.achievement-special .achievement-type {
+  color: var(--gold-light);
+}
+
+.achievement-special h3 {
+  color: #f5d99f;
+}
+
+.achievement-special p {
+  color: #e0cfb8;
+}
+
+@keyframes goldGlow {
+  from {
+    box-shadow: 0 0 8px rgba(213,177,116,0.3);
+  }
+  to {
+    box-shadow:
+      0 0 18px rgba(213,177,116,0.7),
+      0 0 35px rgba(213,177,116,0.35);
+  }
+}
+
+@keyframes goldShine {
+  0% { left: -100%; }
+  100% { left: 150%; }
 }
