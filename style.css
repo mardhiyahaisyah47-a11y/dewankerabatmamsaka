@@ -3975,3 +3975,165 @@ p {
   }
 }
 
+/* =========================================
+   JUARA UMUM - GLOWING FEATURE CARD
+   ========================================= */
+.achievement-special {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  align-items: center;
+  gap: 35px;
+  min-height: 320px;
+  margin-top: 30px;
+  padding: 42px 48px;
+  overflow: hidden;
+  border: 1px solid rgba(224, 190, 125, 0.95);
+  border-radius: 5px;
+  background:
+    radial-gradient(ellipse at 82% 18%, rgba(225, 187, 112, 0.22), transparent 42%),
+    linear-gradient(125deg, #493321 0%, #35251b 52%, #241911 100%);
+  box-shadow:
+    0 0 10px rgba(211, 177, 116,  0.32),
+    0 0 28px rgba(211, 177, 116, 0.20),
+    inset 0 0 35px rgba(211, 177, 116, 0.08);
+  transition: transform 0.45s ease, box-shadow 0.45s ease;
+}
+
+.achievement-special:hover {
+  transform: translateY(-6px);
+  box-shadow:
+    0 0 14px rgba(235, 202, 143, 0.55),
+    0 0 42px rgba(211, 177, 116, 0.32),
+    inset 0 0 42px rgba(211, 177, 116, 0.12);
+}
+
+/* Kilau cahaya yang bergerak melintasi permukaan kartu */
+.achievement-special::after {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  top: -60%;
+  left: -75%;
+  width: 42%;
+  height: 220%;
+  transform: rotate(25deg);
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 239, 202, 0.10),
+    rgba(255, 239, 202, 0.30),
+    rgba(255, 239, 202, 0.10),
+    transparent
+  );
+  pointer-events: none;
+  animation: achievementShine 5s ease-in-out infinite;
+}
+
+.achievement-special::before {
+  content: "✦";
+  position: absolute;
+  z-index: 0;
+  right: 28px;
+  bottom: -85px;
+  color: rgba(225, 190, 125, 0.12);
+  font-size: 280px;
+  line-height: 1;
+  pointer-events: none;
+  text-shadow: 0 0 30px rgba(225, 190, 125, 0.16);
+}
+
+.special-top,
+.special-body {
+  position: relative;
+  z-index: 1;
+}
+
+.special-top {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+  color: var(--gold-light);
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.special-number {
+  font-family: 'Playfair Display', serif;
+  color: var(--gold-light);
+  font-size: clamp(76px, 10vw, 120px);
+  line-height: 1;
+  text-shadow: 0 0 12px rgba(225, 190, 125, 0.45), 0 0 32px rgba(225, 190, 125, 0.25);
+}
+
+.special-trophy {
+  margin-bottom: 15px;
+  font-size: 44px;
+  filter: drop-shadow(0 0 10px rgba(238, 198, 119, 0.45));
+}
+
+.special-body .achievement-type {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--gold-light);
+}
+
+.special-body h2 {
+  margin: 0 0 12px;
+  color: #fff7e9;
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(36px, 5vw, 58px);
+  font-weight: 500;
+  text-shadow: 0 0 18px rgba(225, 190, 125, 0.20);
+}
+
+.special-body p {
+  color: #d5c4ad;
+  font-size: 13px;
+}
+
+.special-footer {
+  display: inline-block;
+  margin-top: 28px;
+  padding-top: 13px;
+  border-top: 1px solid rgba(225, 190, 125, 0.55);
+  color: var(--gold-light);
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+@keyframes achievementShine {
+  0%, 15% { left: -75%; opacity: 0; }
+  25% { opacity: 1; }
+  55% { left: 135%; opacity: 0.75; }
+  56%, 100% { left: 135%; opacity: 0; }
+}
+
+@media (max-width: 768px) {
+  .achievement-special {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    min-height: auto;
+    padding: 28px;
+  }
+  .special-top {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .special-number { font-size: 68px; }
+  .special-body h2 { font-size: 38px; }
+}
+
+@media (max-width: 420px) {
+  .achievement-special { padding: 22px; }
+  .special-top { font-size: 8px; letter-spacing: 2px; }
+  .special-number { font-size: 58px; }
+  .special-body h2 { font-size: 32px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .achievement-special::after { animation: none; }
+}
