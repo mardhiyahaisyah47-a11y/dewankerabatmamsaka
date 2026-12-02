@@ -216,56 +216,144 @@ document.addEventListener("DOMContentLoaded", () => {
   // GALLERY FILTER
   // =====================================
 
-  const galleryFilters =
-    document.querySelectorAll(".gallery-filter");
+const galleryData = {
+  kebersamaan: [
+    {
+      src: "images/galeri/kebersamaan-1.jpg",
+      title: "Momen Kebersamaan"
+    },
+    {
+      src: "images/galeri/kebersamaan-2.jpg",
+      title: "Satu Keluarga"
+    },
+    {
+      src: "images/galeri/kebersamaan-3.jpg",
+      title: "Cerita Kita"
+    }
+  ],
 
-  const galleryItems =
-    document.querySelectorAll(".gallery-item");
+  latihan: [
+    {
+      src: "images/galeri/latihan-1.jpg",
+      title: "Latihan Kepanduan"
+    },
+    {
+      src: "images/galeri/latihan-2.jpg",
+      title: "Belajar Bersama"
+    },
+    {
+      src: "images/galeri/latihan-3.jpg",
+      title: "Semangat Berlatih"
+    }
+  ],
 
-  galleryFilters.forEach(filter => {
+  kemah: [
+    {
+      src: "images/galeri/kemah-1.jpg",
+      title: "Perkemahan"
+    },
+    {
+      src: "images/galeri/kemah-2.jpg",
+      title: "Malam Kebersamaan"
+    },
+    {
+      src: "images/galeri/kemah-3.jpg",
+      title: "Petualangan di Alam"
+    }
+  ]
+};
 
-    filter.addEventListener("click", () => {
+let currentCategory = "kebersamaan";
+let currentIndex = 0;
+let isTurning = false;
 
-      galleryFilters.forEach(button => {
-        button.classList.remove("active");
-      });
+const currentImage = document.getElementById("galleryCurrentImage");
+const previousImage = document.getElementById("galleryPrevImage");
+const page = document.getElementById("galleryPage");
+const photoTitle = document.getElementById("galleryPhotoTitle");
+const pageNumber = document.getElementById("galleryPageNumber");
 
-      filter.classList.add("active");
+function updateGallery() {
+  const photos = galleryData[currentCategory];
+  const currentPhoto = photos[currentIndex];
 
-      const category = filter.dataset.filter;
+  currentImage.src = currentPhoto.src;
+  currentImage.alt = currentPhoto.title;
+  photoTitle.textContent = currentPhoto.title;
 
-      galleryItems.forEach(item => {
+  pageNumber.textContent =
+    String(currentIndex + 1).padStart(2, "0") +
+    " / " +
+    String(photos.length).padStart(2, "0");
 
-        const matches =
-          category === "all" ||
-          item.dataset.category === category;
+  const previousIndex =
+    (currentIndex - 1 + photos.length) % photos.length;
 
-        if (matches) {
+  previousImage.src = photos[previousIndex].src;
+}
 
-          item.style.display = "block";
+function changePhoto(direction) {
+  if (isTurning) return;
 
-          item.animate(
-            [
-              { opacity: 0, transform: "translateY(15px)" },
-              { opacity: 1, transform: "translateY(0)" }
-            ],
-            {
-              duration: 350,
-              easing: "ease"
-            }
-          );
+  isTurning = true;
 
-        } else {
+  page.classList.remove("turn-next", "turn-prev");
 
-          item.style.display = "none";
+  // Memulai ulang animasi
+  void page.offsetWidth;
 
-        }
+  page.classList.add(
+    direction === 1 ? "turn-next" : "turn-prev"
+  );
 
-      });
+  setTimeout(() => {
+    const photos = galleryData[currentCategory];
 
-    });
+    currentIndex =
+      (currentIndex + direction + photos.length) %
+      photos.length;
 
+    updateGallery();
+
+    page.classList.remove("turn-next", "turn-prev");
+    isTurning = false;
+  }, 400);
+}
+
+// Tombol halaman
+document.getElementById("galleryNext").addEventListener("click", () => {
+  changePhoto(1);
+});
+
+document.getElementById("galleryPrev").addEventListener("click", () => {
+  changePhoto(-1);
+});
+
+// Klik halaman kanan untuk foto berikutnya
+page.addEventListener("click", (event) => {
+  if (event.target.closest(".page-caption")) return;
+  changePhoto(1);
+});
+
+// Ganti kategori
+document.querySelectorAll(".gallery-tab").forEach((tab) => {
+  tab.addEventListener("click", () => {
+    if (isTurning) return;
+
+    document.querySelector(".gallery-tab.active")
+      ?.classList.remove("active");
+
+    tab.classList.add("active");
+
+    currentCategory = tab.dataset.category;
+    currentIndex = 0;
+
+    updateGallery();
   });
+});
+
+// Tampilkan foto pertama
+updateGallery();
 
   // =====================================
   // PHOTO LIGHTBOX
