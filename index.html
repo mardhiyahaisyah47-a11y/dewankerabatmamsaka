@@ -685,82 +685,68 @@
 
     </section>
 
-    <!-- GALERI -->
-    <section class="gallery section-padding" id="galeri">
 
-      <div class="section-heading reveal">
-        <span class="section-number">07 / MOMENTS</span>
-        <h2>Stories in <em>frames.</em></h2>
-        <p>Potongan cerita, kenangan, dan perjalanan Dewan Kerabat.</p>
+<section class="gallery-section" id="galeri">
+  <div class="gallery-heading">
+    <span class="gallery-label">OUR MEMORIES</span>
+    <h2>Galeri <span>Kenangan</span></h2>
+    <p>Setiap halaman menyimpan cerita kebersamaan kita.</p>
+  </div>
+
+  <!-- Kategori Galeri -->
+  <div class="gallery-tabs">
+    <button class="gallery-tab active" data-category="kebersamaan">
+      Kebersamaan
+    </button>
+    <button class="gallery-tab" data-category="latihan">
+      Kegiatan & Latihan
+    </button>
+    <button class="gallery-tab" data-category="kemah">
+      Perkemahan
+    </button>
+  </div>
+
+  <!-- Buku Galeri -->
+  <div class="gallery-book">
+    <div class="book-spine"></div>
+
+    <!-- Halaman kiri -->
+    <div class="book-page book-left">
+      <img id="galleryPrevImage"
+           src="images/galeri/kebersamaan-1.jpg"
+           alt="Foto sebelumnya">
+      <span class="page-decoration">DEWAN KERABAT</span>
+    </div>
+
+    <!-- Halaman kanan -->
+    <div class="book-page book-right" id="galleryPage">
+      <img id="galleryCurrentImage"
+           src="images/galeri/kebersamaan-2.jpg"
+           alt="Foto galeri">
+
+      <div class="page-caption">
+        <span id="galleryPhotoTitle">Kebersamaan</span>
+        <span id="galleryPageNumber">01 / 03</span>
       </div>
+    </div>
 
-      <div class="gallery-filters reveal">
+    <!-- Tombol pindah halaman -->
+    <button class="book-nav book-prev" id="galleryPrev"
+            aria-label="Foto sebelumnya">
+      &#10094;
+    </button>
 
-        <button class="gallery-filter active" data-filter="all">Semua</button>
-        <button class="gallery-filter" data-filter="camp">Perkemahan</button>
-        <button class="gallery-filter" data-filter="training">Latihan</button>
-        <button class="gallery-filter" data-filter="event">Kegiatan</button>
+    <button class="book-nav book-next" id="galleryNext"
+            aria-label="Foto berikutnya">
+      &#10095;
+    </button>
+  </div>
 
-      </div>
+  <div class="gallery-footer">
+    <span>MEMORIES THAT LAST FOREVER</span>
+  </div>
+</section>
 
-      <div class="gallery-grid">
-
-        <div class="gallery-item tall reveal" data-category="camp">
-          <img src="https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?auto=format&fit=crop&w=900&q=85" alt="Perkemahan" class="photo">
-          <div class="gallery-overlay">
-            <span>PERKEMAHAN</span>
-            <strong>Moments of togetherness</strong>
-          </div>
-        </div>
-
-        <div class="gallery-item reveal" data-category="training">
-          <img src="https://images.unsplash.com/photo-1501555088652-021faa5b5a5b?auto=format&fit=crop&w=900&q=85" alt="Latihan kepanduan" class="photo">
-          <div class="gallery-overlay">
-            <span>LATIHAN</span>
-            <strong>Growing through experience</strong>
-          </div>
-        </div>
-
-        <div class="gallery-item reveal" data-category="event">
-          <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=900&q=85" alt="Kegiatan" class="photo">
-          <div class="gallery-overlay">
-            <span>KEGIATAN</span>
-            <strong>Every moment matters</strong>
-          </div>
-        </div>
-
-        <div class="gallery-item reveal" data-category="camp">
-          <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=900&q=85" alt="Camping" class="photo">
-          <div class="gallery-overlay">
-            <span>CAMPING</span>
-            <strong>Beyond the comfort zone</strong>
-          </div>
-        </div>
-
-        <div class="gallery-item wide reveal" data-category="event">
-          <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=1200&q=85" alt="Kebersamaan" class="photo">
-          <div class="gallery-overlay">
-            <span>KEBERSAMAAN</span>
-            <strong>One family, one journey</strong>
-          </div>
-        </div>
-
-        <div class="gallery-item reveal" data-category="training">
-          <img src="https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=900&q=85" alt="Aktivitas" class="photo">
-          <div class="gallery-overlay">
-            <span>AKTIVITAS</span>
-            <strong>Learn, lead, serve</strong>
-          </div>
-        </div>
-
-      </div>
-
-      <p class="gallery-note">
-        Foto-foto di atas merupakan foto sementara.
-        Dokumentasi asli Dewan Kerabat Mamsaka akan menggantikannya.
-      </p>
-
-    </section>
 
     <!-- STAFF -->
     <section class="staff section-padding" id="staff">
