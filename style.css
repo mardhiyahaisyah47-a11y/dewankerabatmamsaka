@@ -4005,3 +4005,36 @@ p {
   margin-left: auto !important;
   margin-right: auto !important;
 }
+/* ===== ALBUM TITLE ===== */
+
+.album-title {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.album-title-label {
+  display: inline-block;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 5px;
+  color: #a88754;
+  margin-bottom: 10px;
+}
+
+.album-title h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(24px, 4vw, 36px);
+  font-weight: 500;
+  font-style: italic;
+  color: #6b4e32;
+  margin: 0 0 10px;
+}
+
+.album-title p {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  color: #a58a65;
+  letter-spacing: 0.5px;
+  margin: 0;
+}
