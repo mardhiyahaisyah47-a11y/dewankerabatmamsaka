@@ -216,98 +216,177 @@ document.addEventListener("DOMContentLoaded", () => {
   // GALLERY FILTER
   // =====================================
 
+/* ===== DATA GALERI ===== */
+
 const galleryData = {
-  kebersamaan: [
-    {
-      src: "images/galeri/kebersamaan-1.jpg",
-      title: "Momen Kebersamaan"
-    },
-    {
-      src: "images/galeri/kebersamaan-2.jpg",
-      title: "Satu Keluarga"
-    },
-    {
-      src: "images/galeri/kebersamaan-3.jpg",
-      title: "Cerita Kita"
-    }
-  ],
+  kebersamaan: {
+    name: "Album Kebersamaan",
+    photos: [
+      {
+        src: "images/galeri/kebersamaan-1.jpg",
+        title: "Momen Kebersamaan"
+      },
+      {
+        src: "images/galeri/kebersamaan-2.jpg",
+        title: "Satu Keluarga"
+      },
+      {
+        src: "images/galeri/kebersamaan-3.jpg",
+        title: "Cerita Kita"
+      },
+      {
+        src: "images/galeri/kebersamaan-4.jpg",
+        title: "Senyum Bersama"
+      },
+      {
+        src: "images/galeri/kebersamaan-5.jpg",
+        title: "Kenangan Indah"
+      },
+      {
+        src: "images/galeri/kebersamaan-6.jpg",
+        title: "Keluarga Dewan Kerabat"
+      }
+    ]
+  },
 
-  latihan: [
-    {
-      src: "images/galeri/latihan-1.jpg",
-      title: "Latihan Kepanduan"
-    },
-    {
-      src: "images/galeri/latihan-2.jpg",
-      title: "Belajar Bersama"
-    },
-    {
-      src: "images/galeri/latihan-3.jpg",
-      title: "Semangat Berlatih"
-    }
-  ],
+  latihan: {
+    name: "Album Kegiatan & Latihan",
+    photos: [
+      {
+        src: "images/galeri/latihan-1.jpg",
+        title: "Latihan Kepanduan"
+      },
+      {
+        src: "images/galeri/latihan-2.jpg",
+        title: "Belajar Bersama"
+      },
+      {
+        src: "images/galeri/latihan-3.jpg",
+        title: "Semangat Berlatih"
+      },
+      {
+        src: "images/galeri/latihan-4.jpg",
+        title: "Latihan Baris-Berbaris"
+      },
+      {
+        src: "images/galeri/latihan-5.jpg",
+        title: "Mengasah Keterampilan"
+      }
+    ]
+  },
 
-  kemah: [
-    {
-      src: "images/galeri/kemah-1.jpg",
-      title: "Perkemahan"
-    },
-    {
-      src: "images/galeri/kemah-2.jpg",
-      title: "Malam Kebersamaan"
-    },
-    {
-      src: "images/galeri/kemah-3.jpg",
-      title: "Petualangan di Alam"
-    }
-  ]
+  kemah: {
+    name: "Album Perkemahan",
+    photos: [
+      {
+        src: "images/galeri/kemah-1.jpg",
+        title: "Petualangan Dimulai"
+      },
+      {
+        src: "images/galeri/kemah-2.jpg",
+        title: "Malam Kebersamaan"
+      },
+      {
+        src: "images/galeri/kemah-3.jpg",
+        title: "Cerita di Alam"
+      },
+      {
+        src: "images/galeri/kemah-4.jpg",
+        title: "Mendirikan Tenda"
+      },
+      {
+        src: "images/galeri/kemah-5.jpg",
+        title: "Api Semangat"
+      },
+      {
+        src: "images/galeri/kemah-6.jpg",
+        title: "Kenangan Perkemahan"
+      }
+    ]
+  }
 };
+
+
+/* ===== ELEMENT GALERI ===== */
 
 let currentCategory = "kebersamaan";
 let currentIndex = 0;
 let isTurning = false;
 
-const currentImage = document.getElementById("galleryCurrentImage");
-const previousImage = document.getElementById("galleryPrevImage");
-const page = document.getElementById("galleryPage");
-const photoTitle = document.getElementById("galleryPhotoTitle");
-const pageNumber = document.getElementById("galleryPageNumber");
+const currentImage = document.getElementById(
+  "galleryCurrentImage"
+);
+
+const previousImage = document.getElementById(
+  "galleryPrevImage"
+);
+
+const page = document.getElementById(
+  "galleryPage"
+);
+
+const photoTitle = document.getElementById(
+  "galleryPhotoTitle"
+);
+
+const pageNumber = document.getElementById(
+  "galleryPageNumber"
+);
+
+
+/* ===== UPDATE FOTO ===== */
 
 function updateGallery() {
-  const photos = galleryData[currentCategory];
+  const album = galleryData[currentCategory];
+  const photos = album.photos;
+
   const currentPhoto = photos[currentIndex];
 
+  // Foto halaman kanan
   currentImage.src = currentPhoto.src;
   currentImage.alt = currentPhoto.title;
+
   photoTitle.textContent = currentPhoto.title;
 
+  // Nomor halaman
   pageNumber.textContent =
     String(currentIndex + 1).padStart(2, "0") +
     " / " +
     String(photos.length).padStart(2, "0");
 
+  // Foto halaman kiri
   const previousIndex =
     (currentIndex - 1 + photos.length) % photos.length;
 
   previousImage.src = photos[previousIndex].src;
+  previousImage.alt = photos[previousIndex].title;
 }
+
+
+/* ===== PINDAH HALAMAN ===== */
 
 function changePhoto(direction) {
   if (isTurning) return;
 
   isTurning = true;
 
-  page.classList.remove("turn-next", "turn-prev");
+  page.classList.remove(
+    "turn-next",
+    "turn-prev"
+  );
 
-  // Memulai ulang animasi
+  // Mengulang animasi
   void page.offsetWidth;
 
   page.classList.add(
-    direction === 1 ? "turn-next" : "turn-prev"
+    direction === 1
+      ? "turn-next"
+      : "turn-prev"
   );
 
   setTimeout(() => {
-    const photos = galleryData[currentCategory];
+    const photos =
+      galleryData[currentCategory].photos;
 
     currentIndex =
       (currentIndex + direction + photos.length) %
@@ -315,45 +394,70 @@ function changePhoto(direction) {
 
     updateGallery();
 
-    page.classList.remove("turn-next", "turn-prev");
+    page.classList.remove(
+      "turn-next",
+      "turn-prev"
+    );
+
     isTurning = false;
   }, 400);
 }
 
-// Tombol halaman
-document.getElementById("galleryNext").addEventListener("click", () => {
-  changePhoto(1);
-});
 
-document.getElementById("galleryPrev").addEventListener("click", () => {
-  changePhoto(-1);
-});
+/* ===== TOMBOL NAVIGASI ===== */
 
-// Klik halaman kanan untuk foto berikutnya
-page.addEventListener("click", (event) => {
-  if (event.target.closest(".page-caption")) return;
-  changePhoto(1);
-});
-
-// Ganti kategori
-document.querySelectorAll(".gallery-tab").forEach((tab) => {
-  tab.addEventListener("click", () => {
-    if (isTurning) return;
-
-    document.querySelector(".gallery-tab.active")
-      ?.classList.remove("active");
-
-    tab.classList.add("active");
-
-    currentCategory = tab.dataset.category;
-    currentIndex = 0;
-
-    updateGallery();
+document.getElementById("galleryNext")
+  .addEventListener("click", () => {
+    changePhoto(1);
   });
+
+document.getElementById("galleryPrev")
+  .addEventListener("click", () => {
+    changePhoto(-1);
+  });
+
+
+/* ===== KLIK HALAMAN BUKU ===== */
+
+page.addEventListener("click", (event) => {
+  if (event.target.closest(".page-caption")) {
+    return;
+  }
+
+  changePhoto(1);
 });
 
-// Tampilkan foto pertama
+
+/* ===== GANTI ALBUM ===== */
+
+document.querySelectorAll(".gallery-tab")
+  .forEach((tab) => {
+
+    tab.addEventListener("click", () => {
+      if (isTurning) return;
+
+      document.querySelector(
+        ".gallery-tab.active"
+      )?.classList.remove("active");
+
+      tab.classList.add("active");
+
+      // Ganti album
+      currentCategory = tab.dataset.category;
+
+      // Mulai dari halaman pertama
+      currentIndex = 0;
+
+      updateGallery();
+    });
+
+  });
+
+
+/* ===== TAMPILKAN ALBUM PERTAMA ===== */
+
 updateGallery();
+
 
   // =====================================
   // PHOTO LIGHTBOX
