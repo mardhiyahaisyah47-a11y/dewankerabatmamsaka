@@ -223,12 +223,12 @@ const galleryData = {
     name: "Album Kebersamaan",
     photos: [
       {
-        src: "pelan.jpeg",
-        title: "Pelantikan Periode 2026"
+        src: "stj.jpeg",
+        title: "Serah Terima Jabatan"
       },
       {
-        src: "images/galeri/kebersamaan-2.jpg",
-        title: "Satu Keluarga"
+        src: "lomba.jpg",
+        title: "Hasil Dari Kebersamaan"
       },
       {
         src: "images/galeri/kebersamaan-3.jpg",
@@ -243,8 +243,8 @@ const galleryData = {
         title: "Kenangan Indah"
       },
       {
-        src: "images/galeri/kebersamaan-6.jpg",
-        title: "Keluarga Dewan Kerabat"
+        src: "pelan.jpeg",
+        title: "Keluarga Dewan Kerabat Periode 2026"
       }
     ]
   },
@@ -253,16 +253,20 @@ const galleryData = {
     name: "Album Kegiatan & Latihan",
     photos: [
       {
-        src: "images/galeri/latihan-1.jpg",
-        title: "Latihan Kepanduan"
+        src: "hw-awal.jpeg",
+        title: "Pembukaan HW"
       },
       {
-        src: "images/galeri/latihan-2.jpg",
-        title: "Belajar Bersama"
+        src: "lm.jpeg",
+        title: "Latihan Semaphore"
+      },
+         {
+        src: "reker.jpg",
+        title: "Rapat Kerja Pimpinan"
       },
       {
-        src: "images/galeri/latihan-3.jpg",
-        title: "Semangat Berlatih"
+        src: "skt.jpg",
+        title: "Syarat Kenaikan Tingkat"
       },
       {
         src: "images/galeri/latihan-4.jpg",
