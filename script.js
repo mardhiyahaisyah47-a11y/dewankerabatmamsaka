@@ -223,8 +223,8 @@ const galleryData = {
     name: "Album Kebersamaan",
     photos: [
       {
-        src: "images/galeri/kebersamaan-1.jpg",
-        title: "Momen Kebersamaan"
+        src: "pelan.jpeg",
+        title: "Pelantikan Periode 2026"
       },
       {
         src: "images/galeri/kebersamaan-2.jpg",
