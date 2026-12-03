@@ -669,64 +669,90 @@
 
 
 <!-- Buku Galeri -->
-    
-<!-- Judul Album -->
-<div class="album-title">
-  <span class="album-title-label">OUR MEMORY</span>
-  <h3>A Book Of Memories</h3>
-  <p>Open the book, relive the moments.</p>
-</div>
 
-<div class="gallery-book">
-  <div class="book-spine"></div>
+<!-- BUKU GALERI -->
+<section class="gallery-section section-padding" id="galeri">
 
-  <!-- Halaman kiri -->
-  <div class="book-page book-left">
-    <img
-      id="galleryPrevImage"
-      src="pelan.jpeg"
-      alt="Foto halaman kiri"
-           <div class="page-caption">
-      <span id="galleryPhotoTitle">Pelantikan Periode 2026</span>
-    >
-
-    <span class="page-decoration">
-      DEWAN KERABAT
-    </span>
+  <!-- Judul Album -->
+  <div class="album-title">
+    <span class="album-title-label">OUR MEMORY</span>
+    <h3>A Book Of Memories</h3>
+    <p>Open the book, relive the moments.</p>
   </div>
 
-  <!-- Halaman kanan -->
-  <div class="book-page book-right" id="galleryPage">
-    <img
-      id="galleryCurrentImage"
-      <img src="pelan.jpeg"
-      alt="Foto halaman kanan"
-    >
+  <!-- Pilihan Album -->
+  <div class="gallery-tabs">
+    <button class="gallery-tab active" data-category="kebersamaan">
+      Kebersamaan
+    </button>
 
-    <div class="page-caption">
-      <span id="galleryPhotoTitle">RakerPim</span>
-      <span id="galleryPageNumber">01 / 03</span>
+    <button class="gallery-tab" data-category="latihan">
+      Kegiatan & Latihan
+    </button>
+
+    <button class="gallery-tab" data-category="kemah">
+      Perkemahan
+    </button>
+  </div>
+
+  <!-- Buku Galeri -->
+  <div class="gallery-book">
+
+    <div class="book-spine"></div>
+
+    <!-- Halaman Kiri -->
+    <div class="book-page book-left">
+      <img
+        id="galleryPrevImage"
+        src="keber.JPG"
+        alt="Foto sebelumnya"
+      >
+
+      <div class="page-caption">
+        <span>Our Memories</span>
+      </div>
+
+      <span class="page-decoration">
+        DEWAN KERABAT
+      </span>
     </div>
+
+    <!-- Halaman Kanan -->
+    <div class="book-page book-right" id="galleryPage">
+
+      <img
+        id="galleryCurrentImage"
+        src="keber.JPG"
+        alt="Foto galeri"
+      >
+
+      <div class="page-caption">
+        <span id="galleryPhotoTitle">Momen Kebersamaan</span>
+        <span id="galleryPageNumber">01 / 06</span>
+      </div>
+
+    </div>
+
+    <!-- Navigasi -->
+    <button
+      class="book-nav book-prev"
+      id="galleryPrev"
+      aria-label="Halaman sebelumnya"
+    >
+      &#10094;
+    </button>
+
+    <button
+      class="book-nav book-next"
+      id="galleryNext"
+      aria-label="Halaman berikutnya"
+    >
+      &#10095;
+    </button>
+
   </div>
 
-  <!-- Tombol navigasi -->
-  <button
-    class="book-nav book-prev"
-    id="galleryPrev"
-    aria-label="Halaman sebelumnya"
-  >
-    &#10094;
-  </button>
-
-  <button
-    class="book-nav book-next"
-    id="galleryNext"
-    aria-label="Halaman berikutnya"
-  >
-    &#10095;
-  </button>
-</div>
-
+</section>
 
 
     <!-- STAFF -->
