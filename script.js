@@ -287,15 +287,15 @@ const galleryData = {
     name: "Album Perkemahan",
     photos: [
       {
-        src: "images/galeri/kemah-1.jpg",
+        src: "kemah.jpeg",
         title: "Petualangan Dimulai"
       },
       {
-        src: "images/galeri/kemah-2.jpg",
+        src: "kemah asik.jpg",
         title: "Malam Kebersamaan"
       },
       {
-        src: "images/galeri/kemah-3.jpg",
+        src: "kemah asik 2.jpg",
         title: "Cerita di Alam"
       },
       {
