@@ -226,16 +226,20 @@ const galleryData = {
         src: "stj.jpeg",
         title: "Serah Terima Jabatan"
       },
+       {
+        src: "Simbolis Pengesahan Maskot.jpg",
+        title: "Simbolis Pengesahan Maskot"
+      },
       {
         src: "lomba.jpg",
-        title: "Hasil Dari Kebersamaan"
+        title: "Prestasi, Dedikasi, Kebersamaan"
       },
       {
-        src: "images/galeri/kebersamaan-3.jpg",
-        title: "Cerita Kita"
+        src: "Perform.jpg",
+        title: "Tegap, Kompak, Berkarakter"
       },
       {
-        src: "images/galeri/kebersamaan-4.jpg",
+        src: "",
         title: "Senyum Bersama"
       },
       {
@@ -269,8 +273,8 @@ const galleryData = {
         title: "Syarat Kenaikan Tingkat"
       },
       {
-        src: "images/galeri/latihan-4.jpg",
-        title: "Latihan Baris-Berbaris"
+        src: "Latihan Pioneering.jpg",
+        title: "Latihan Pioneering"
       },
       {
         src: "images/galeri/latihan-5.jpg",
