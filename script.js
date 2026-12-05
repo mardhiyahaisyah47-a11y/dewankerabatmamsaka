@@ -465,52 +465,20 @@ document.querySelectorAll(".gallery-tab")
 /* ===== TAMPILKAN ALBUM PERTAMA ===== */
 
 updateGallery();
+// =====================================
+// CLOSE MOBILE MENU WITH ESCAPE
+// =====================================
 
-lightbox.addEventListener("click", event => {
+document.addEventListener("keydown", event => {
 
-  if (event.target === lightbox) {
-    closeLightbox();
+  if (event.key === "Escape") {
+
+    navMenu.classList.remove("open");
+    document.body.classList.remove("no-scroll");
+
   }
 
 });
-
-  });
-
-  function closeLightbox() {
-
-    lightbox.classList.remove("active");
-    document.body.classList.remove("no-scroll");
-
-    lightboxImage.src = "";
-
-  }
-
-  lightboxClose.addEventListener(
-    "click",
-    closeLightbox
-  );
-
-  lightbox.addEventListener("click", event => {
-
-    if (event.target === lightbox) {
-      closeLightbox();
-    }
-
-  });
-
-  document.addEventListener("keydown", event => {
-
-    if (event.key === "Escape") {
-
-      closeLightbox();
-
-      navMenu.classList.remove("open");
-      document.body.classList.remove("no-scroll");
-
-    }
-
-  });
-
   // =====================================
   // IMAGE FALLBACK
   // =====================================
