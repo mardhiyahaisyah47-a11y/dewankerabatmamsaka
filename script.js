@@ -253,11 +253,11 @@ const galleryData = {
         title: "Latihan Semaphore"
       },
          {
-        src: "Raker.jpg",
+        src: "rakerr.jpg",
         title: "Rapat Kerja Pimpinan"
       },
       {
-        src: "skt.jpg",
+        src: "skt asik.jpeg",
         title: "Syarat Kenaikan Tingkat"
       },
       {
@@ -266,7 +266,7 @@ const galleryData = {
       },
       {
         src: "dirikan tenda.jpg",
-        title: "Satu Tenda, Satu Cerita"
+        title: "Latihan Mendirikan Tenda"
       }
     ]
   },
@@ -276,15 +276,15 @@ const galleryData = {
     photos: [
       {
         src: "kemah.jpeg",
-        title: "Petualangan Dimulai"
+        title: "Satu Cerita, Satu Keluarga"
       },
       {
         src: "kemah asik.jpg",
-        title: "Malam Kebersamaan"
+        title: "Belajar Bersama, Tumbuh Bersama"
       },
       {
         src: "kemah asik 2.jpg",
-        title: "Cerita di Alam"
+        title: "Tuntas Berkegiatan, Erat Persaudaraan"
       },
       {
         src: "kemah staff.jpg",
