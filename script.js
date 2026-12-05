@@ -543,4 +543,4 @@ lightbox.addEventListener("click", event => {
     "Dewan Kerabat Mamsaka website berhasil dimuat. ⚜️"
   );
 
-});
+}
