@@ -3728,54 +3728,7 @@ p {
     font-size: 8px;
 
   }
-
-
-
-  /* STAFF */
-
-
-
-  .staff-feature {
-
-    grid-template-columns: 1fr;
-
-    gap: 30px;
-
-  }
-
-
-
-  .staff-feature-image img {
-
-    height: 350px;
-
-  }
-
-
-
-  .staff-feature-text h3 {
-
-    font-size: 42px;
-
-  }
-
-
-
-  .staff-gallery {
-
-    grid-template-columns: 1fr;
-
-  }
-
-
-
-  .staff-photo img {
-
-    height: 350px;
-
-  }
-
-
+ 
 
   /* CONTACT */
 
@@ -4038,3 +3991,218 @@ p {
   letter-spacing: 0.5px;
   margin: 0;
 }
+
+
+/* =====================================
+   KNOW BEFORE YOU JOIN - KNOWLEDGE CENTER
+===================================== */
+
+.knowledge-section {
+  background: var(--bg-soft);
+  color: var(--text);
+}
+
+.knowledge-header {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 65px;
+}
+
+.knowledge-header h2 {
+  font-size: clamp(42px, 6vw, 72px);
+  margin: 22px 0;
+}
+
+.knowledge-header p {
+  font-size: 13px;
+  max-width: 580px;
+  margin: 0 auto;
+}
+
+.knowledge-intro {
+  max-width: 850px;
+  margin: 0 auto 55px;
+  text-align: center;
+  padding: 35px;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.knowledge-intro h3 {
+  font-size: clamp(27px, 4vw, 42px);
+  margin: 15px 0;
+}
+
+.knowledge-intro p {
+  max-width: 650px;
+  margin: 0 auto;
+  font-size: 12px;
+}
+
+/* KNOWLEDGE GRID */
+
+.knowledge-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.knowledge-card {
+  position: relative;
+  padding: 35px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  transition: var(--transition);
+}
+
+.knowledge-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--gold);
+  box-shadow: 0 15px 35px rgba(53, 37, 27, 0.07);
+}
+
+.knowledge-number {
+  position: absolute;
+  top: 25px;
+  right: 30px;
+  font-family: 'Playfair Display', serif;
+  font-size: 35px;
+  color: rgba(195, 160, 103, 0.35);
+}
+
+.knowledge-icon {
+  font-size: 30px;
+  color: var(--gold);
+  margin-bottom: 25px;
+}
+
+.knowledge-card .small-label {
+  font-size: 9px;
+}
+
+.knowledge-card h3 {
+  font-size: clamp(23px, 3vw, 30px);
+  margin: 13px 0;
+}
+
+.knowledge-card > p {
+  font-size: 12px;
+  min-height: 65px;
+}
+
+/* EXPANDABLE DETAILS */
+
+.knowledge-detail {
+  margin-top: 25px;
+  border-top: 1px solid var(--border);
+}
+
+.knowledge-detail summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 18px;
+  color: var(--gold);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.knowledge-detail summary::-webkit-details-marker {
+  display: none;
+}
+
+.knowledge-detail summary span {
+  font-size: 18px;
+  transition: transform 0.3s ease;
+}
+
+.knowledge-detail[open] summary span {
+  transform: rotate(45deg);
+}
+
+.knowledge-detail-content {
+  padding: 20px 0 5px;
+  animation: knowledgeFade 0.4s ease;
+}
+
+.knowledge-detail-content h4 {
+  font-size: 19px;
+  margin-bottom: 10px;
+}
+
+.knowledge-detail-content p {
+  font-size: 11px;
+  line-height: 1.9;
+}
+
+@keyframes knowledgeFade {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* CLOSING QUOTE */
+
+.knowledge-quote {
+  text-align: center;
+  margin-top: 90px;
+  padding-top: 55px;
+  border-top: 1px solid var(--border);
+}
+
+.knowledge-quote > span {
+  font-size: 9px;
+  letter-spacing: 4px;
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.knowledge-quote h3 {
+  font-size: clamp(27px, 4vw, 45px);
+  margin: 20px 0 12px;
+}
+
+.knowledge-quote p {
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+/* RESPONSIVE KNOWLEDGE CENTER */
+
+@media (max-width: 768px) {
+  .knowledge-header {
+    margin-bottom: 45px;
+  }
+
+  .knowledge-intro {
+    padding: 25px 10px;
+    margin-bottom: 35px;
+  }
+
+  .knowledge-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .knowledge-card {
+    padding: 28px;
+  }
+
+  .knowledge-card > p {
+    min-height: auto;
+  }
+
+  .knowledge-quote {
+    margin-top: 60px;
+    padding-top: 40px;
+  }
+}
+
