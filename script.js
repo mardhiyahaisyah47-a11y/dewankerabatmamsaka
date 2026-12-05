@@ -466,34 +466,13 @@ document.querySelectorAll(".gallery-tab")
 
 updateGallery();
 
+lightbox.addEventListener("click", event => {
 
-  // =====================================
-  // PHOTO LIGHTBOX
-  // =====================================
+  if (event.target === lightbox) {
+    closeLightbox();
+  }
 
-  const lightbox =
-    document.getElementById("lightbox");
-
-  const lightboxImage =
-    document.getElementById("lightboxImage");
-
-  const lightboxClose =
-    document.getElementById("lightboxClose");
-
-  galleryItems.forEach(item => {
-
-    item.addEventListener("click", () => {
-
-      const image = item.querySelector("img");
-
-      lightboxImage.src = image.src;
-      lightboxImage.alt = image.alt;
-
-      lightbox.classList.add("active");
-
-      document.body.classList.add("no-scroll");
-
-    });
+});
 
   });
 
