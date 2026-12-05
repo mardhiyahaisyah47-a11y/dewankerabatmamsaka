@@ -237,18 +237,6 @@ const galleryData = {
       {
         src: "Perform.jpg",
         title: "Tegap, Kompak, Berkarakter"
-      },
-      {
-        src: "",
-        title: "Senyum Bersama"
-      },
-      {
-        src: "images/galeri/kebersamaan-5.jpg",
-        title: "Kenangan Indah"
-      },
-      {
-        src: "pelan.jpeg",
-        title: "Keluarga Dewan Kerabat Periode 2026"
       }
     ]
   },
@@ -277,8 +265,8 @@ const galleryData = {
         title: "Latihan Pioneering"
       },
       {
-        src: "images/galeri/latihan-5.jpg",
-        title: "Mengasah Keterampilan"
+        src: "dirikan tenda.jpg",
+        title: "Satu Tenda, Satu Cerita"
       }
     ]
   },
@@ -299,16 +287,8 @@ const galleryData = {
         title: "Cerita di Alam"
       },
       {
-        src: "images/galeri/kemah-4.jpg",
-        title: "Mendirikan Tenda"
-      },
-      {
-        src: "images/galeri/kemah-5.jpg",
-        title: "Api Semangat"
-      },
-      {
-        src: "images/galeri/kemah-6.jpg",
-        title: "Kenangan Perkemahan"
+        src: "kemah staff.jpg",
+        title: "Menguatkan Ikatan, Menyatukan Langkah"
       }
     ]
   }
