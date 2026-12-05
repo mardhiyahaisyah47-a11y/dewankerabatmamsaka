@@ -526,7 +526,7 @@ lightbox.addEventListener("click", event => {
 
   });
 
-  // =====================================
+   // =====================================
   // FOOTER YEAR
   // =====================================
 
@@ -543,4 +543,4 @@ lightbox.addEventListener("click", event => {
     "Dewan Kerabat Mamsaka website berhasil dimuat. ⚜️"
   );
 
-}
+});
