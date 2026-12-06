@@ -388,7 +388,7 @@ function changePhoto(direction) {
     );
 
     isTurning = false;
-  }, 400);
+  }, 200);
 }
 
 
