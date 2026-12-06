@@ -1,1 +1,174 @@
-kuis kepanduan
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#20291f">
+  <title>Scout Academy | Dewan Kerabat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="scout-academy.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="Scout Academy home" data-view="overview">
+        <span class="brand-mark"><i class="brand-star">✦</i></span>
+        <span class="brand-copy"><strong>SCOUT<span>ACADEMY</span></strong><small>KNOWLEDGE & TRAINING CENTER</small></span>
+      </a>
+
+      <div class="side-label">COMMAND MENU</div>
+      <nav class="main-nav" aria-label="Navigasi utama">
+        <button class="nav-link active" data-view="overview"><span class="nav-icon">▦</span><span>Dashboard</span><kbd>01</kbd></button>
+        <button class="nav-link" data-view="morse"><span class="nav-icon">⌁</span><span>Morse Code</span><kbd>02</kbd></button>
+        <button class="nav-link" data-view="semaphore"><span class="nav-icon">⚑</span><span>Semaphore</span><kbd>03</kbd></button>
+        <button class="nav-link" data-view="quiz"><span class="nav-icon">▤</span><span>Scout Quiz</span><kbd>04</kbd></button>
+        <button class="nav-link" data-view="dictionary"><span class="nav-icon">▣</span><span>Dictionary</span><kbd>05</kbd></button>
+        <button class="nav-link" data-view="challenges"><span class="nav-icon">◆</span><span>Skill Challenges</span><kbd>06</kbd></button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="field-card">
+          <div class="field-card-top"><span class="live-dot"></span> FIELD STATUS</div>
+          <strong>READY TO LEARN</strong>
+          <p>Build your knowledge. Sharpen your skills.</p>
+          <div class="field-lines"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+        </div>
+        <a class="back-link" href="../index.html">← BACK TO MAIN WEBSITE</a>
+        <div class="side-footer">QOBILAH AHMAD YANI · MAMSAKA</div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi">☰</button>
+        <div class="breadcrumb"><span>SCOUT ACADEMY</span><b>/</b><strong id="crumbCurrent">DASHBOARD</strong></div>
+        <div class="topbar-right"><span class="top-status"><i class="live-dot"></i> SYSTEM ONLINE</span><span class="top-date" id="currentDate"></span></div>
+      </header>
+
+      <div class="content-wrap">
+        <!-- DASHBOARD -->
+        <section class="view active" id="view-overview">
+          <div class="hero-panel">
+            <div class="hero-copy">
+              <div class="eyebrow"><span class="eyebrow-line"></span> TRAINING DIVISION / 001</div>
+              <h1>LEARN THE SKILLS.<br><em>LEAD THE WAY.</em></h1>
+              <p>Welcome to Scout Academy — your digital field guide to scouting knowledge, codes, and skills.</p>
+              <button class="primary-btn" data-go="morse">EXPLORE TRAINING <span>↗</span></button>
+            </div>
+            <div class="hero-art" aria-hidden="true">
+              <div class="target target-one"></div><div class="target target-two"></div>
+              <div class="hero-cross">+</div><div class="hero-coordinates">06° 52' S<br>112° 22' E</div>
+              <div class="hero-stamp">HW<br><small>EST. 1918</small></div>
+              <div class="hero-number">01<span>/06</span></div>
+            </div>
+            <div class="hero-bottom"><span>SCOUT KNOWLEDGE SYSTEM</span><span>EST. 1918 · HIZBUL WATHAN</span></div>
+          </div>
+
+          <div class="section-heading">
+            <div><div class="eyebrow">YOUR TRAINING SPACE</div><h2>MISSION CONTROL</h2></div>
+            <span class="section-index">OVERVIEW / 01</span>
+          </div>
+
+          <div class="stats-grid">
+            <article class="stat-card"><span class="stat-icon">▦</span><span class="stat-label">AVAILABLE MODULES</span><strong>05</strong><small>Learning categories</small></article>
+            <article class="stat-card"><span class="stat-icon">⌁</span><span class="stat-label">CODE SYSTEMS</span><strong>02</strong><small>Morse & semaphore</small></article>
+            <article class="stat-card"><span class="stat-icon">▤</span><span class="stat-label">QUIZ PROGRESS</span><strong id="quizProgress">00%</strong><small>Your latest quiz score</small></article>
+            <article class="stat-card"><span class="stat-icon">◆</span><span class="stat-label">FIELD CHALLENGES</span><strong>03</strong><small>Practice missions</small></article>
+          </div>
+
+          <div class="section-heading compact-heading"><div><div class="eyebrow">SELECT YOUR OPERATION</div><h2>TRAINING MODULES</h2></div><span class="section-index">ACCESS / 02</span></div>
+          <div class="module-grid">
+            <button class="module-card" data-go="morse"><span class="module-number">01</span><span class="module-symbol">⌁</span><span class="module-title">MORSE CODE</span><span class="module-desc">Decode and translate secret messages.</span><span class="module-arrow">↗</span></button>
+            <button class="module-card" data-go="semaphore"><span class="module-number">02</span><span class="module-symbol">⚑</span><span class="module-title">SEMAPHORE</span><span class="module-desc">Learn visual communication with flags.</span><span class="module-arrow">↗</span></button>
+            <button class="module-card" data-go="quiz"><span class="module-number">03</span><span class="module-symbol">▤</span><span class="module-title">SCOUT QUIZ</span><span class="module-desc">Test your scouting knowledge.</span><span class="module-arrow">↗</span></button>
+            <button class="module-card" data-go="dictionary"><span class="module-number">04</span><span class="module-symbol">▣</span><span class="module-title">SCOUT DICTIONARY</span><span class="module-desc">Explore useful scouting terms.</span><span class="module-arrow">↗</span></button>
+            <button class="module-card" data-go="challenges"><span class="module-number">05</span><span class="module-symbol">◆</span><span class="module-title">SKILL CHALLENGES</span><span class="module-desc">Complete mini missions and practice.</span><span class="module-arrow">↗</span></button>
+          </div>
+          <div class="notice-strip"><span class="notice-mark">i</span><p><strong>CADET NOTICE</strong> — Start with the learning modules, then test your knowledge through the quiz and skill challenges.</p><span class="notice-code">HW / 2026</span></div>
+        </section>
+
+        <!-- MORSE -->
+        <section class="view" id="view-morse">
+          <div class="page-intro"><div class="eyebrow">COMMUNICATION SYSTEM / 01</div><h1>MORSE <em>CODE</em></h1><p>Turn letters into dots and dashes, or decode a Morse message into text.</p></div>
+          <div class="tool-layout">
+            <article class="panel translator-panel">
+              <div class="panel-heading"><div><span class="panel-kicker">TRANSLATION TOOL</span><h3>MESSAGE CONVERTER</h3></div><span class="panel-tag">LIVE TOOL</span></div>
+              <label for="morseInput">YOUR MESSAGE</label>
+              <textarea id="morseInput" placeholder="Type a message or Morse code here..."></textarea>
+              <div class="tool-actions"><button class="primary-btn" id="toMorse">TEXT → MORSE <span>→</span></button><button class="outline-btn" id="toText">MORSE → TEXT</button><button class="text-btn" id="clearMorse">CLEAR</button></div>
+              <label for="morseOutput">TRANSLATION RESULT</label>
+              <div class="result-box" id="morseOutput" aria-live="polite">Your translated message will appear here.</div>
+              <button class="copy-btn" id="copyMorse">▣ COPY RESULT</button>
+              <p class="helper-text" id="morseFeedback">Use spaces between Morse letters and / between words when decoding.</p>
+            </article>
+            <aside class="panel info-panel">
+              <span class="panel-kicker">QUICK REFERENCE</span><h3>MORSE ALPHABET</h3>
+              <p class="muted">A combination of short signals (.) and long signals (-).</p>
+              <div class="morse-table" id="morseTable"></div>
+              <div class="tip-box"><strong>FIELD TIP</strong><p>Separate each letter with a space. Use <b>/</b> to separate words.</p></div>
+            </aside>
+          </div>
+        </section>
+
+        <!-- SEMAPHORE -->
+        <section class="view" id="view-semaphore">
+          <div class="page-intro"><div class="eyebrow">VISUAL COMMUNICATION / 02</div><h1>SEMA<em>PHORE</em></h1><p>Discover the basics of flag signaling and practice recognizing letters.</p></div>
+          <div class="semaphore-layout">
+            <article class="panel semaphore-feature">
+              <span class="panel-kicker">LEARNING CENTER</span><h3>HOW SEMAPHORE WORKS</h3>
+              <p class="muted">Semaphore is a visual signaling method that uses two flags held at different angles to represent letters and messages.</p>
+              <div class="flag-demo"><div class="flag-person"><span class="head"></span><span class="body"></span><span class="arm arm-left"></span><span class="arm arm-right"></span><span class="flag flag-left"></span><span class="flag flag-right"></span></div><div class="demo-caption">TWO FLAGS · DIFFERENT POSITIONS · ONE MESSAGE</div></div>
+              <div class="tip-box"><strong>LEARNING NOTE</strong><p>Learn the standard semaphore alphabet chart with your instructor or an official reference, then practice each signal carefully.</p></div>
+            </article>
+            <article class="panel practice-panel">
+              <span class="panel-kicker">PRACTICE MODE</span><h3>LETTER RECOGNITION</h3>
+              <p class="muted">Choose a letter to reveal its practice prompt.</p>
+              <div class="letter-picker" id="semaphoreLetters"></div>
+              <div class="letter-detail" id="semaphoreDetail"><span class="detail-label">SELECTED LETTER</span><strong>—</strong><p>Select a letter above to begin.</p></div>
+            </article>
+          </div>
+        </section>
+
+        <!-- QUIZ -->
+        <section class="view" id="view-quiz">
+          <div class="page-intro"><div class="eyebrow">KNOWLEDGE ASSESSMENT / 03</div><h1>SCOUT <em>QUIZ</em></h1><p>Check what you know about scouting basics and communication codes.</p></div>
+          <div class="quiz-wrap panel">
+            <div class="quiz-top"><div><span class="panel-kicker">CADET KNOWLEDGE TEST</span><h3 id="quizHeading">READY FOR THE TEST?</h3></div><span class="panel-tag" id="quizCounter">10 QUESTIONS</span></div>
+            <div class="quiz-progress"><span id="quizProgressBar"></span></div>
+            <div id="quizStart" class="quiz-start"><div class="quiz-emblem">✦</div><h2>YOUR MISSION<br>STARTS HERE.</h2><p>Answer 10 questions about scouting, Morse code, semaphore, and basic field knowledge.</p><button class="primary-btn" id="startQuiz">START QUIZ <span>→</span></button></div>
+            <div id="quizQuestion" class="quiz-question hidden"><div class="question-meta"><span id="questionNumber">QUESTION 01 / 10</span><span>SELECT ONE ANSWER</span></div><h2 id="questionText"></h2><div class="answer-list" id="answerList"></div><button class="primary-btn" id="nextQuestion" disabled>NEXT QUESTION <span>→</span></button></div>
+            <div id="quizResult" class="quiz-result hidden"><span class="panel-kicker">MISSION COMPLETE</span><div class="result-score" id="finalScore">0%</div><h2 id="resultTitle">GOOD WORK, CADET.</h2><p id="resultMessage"></p><button class="primary-btn" id="retryQuiz">TRY AGAIN <span>↻</span></button></div>
+          </div>
+        </section>
+
+        <!-- DICTIONARY -->
+        <section class="view" id="view-dictionary">
+          <div class="page-intro"><div class="eyebrow">KNOWLEDGE ARCHIVE / 04</div><h1>SCOUT <em>DICTIONARY</em></h1><p>A quick-reference archive for common scouting vocabulary.</p></div>
+          <div class="panel dictionary-panel">
+            <div class="dictionary-head"><div><span class="panel-kicker">FIELD REFERENCE DATABASE</span><h3>TERM ARCHIVE</h3></div><span class="panel-tag" id="termCount">00 TERMS</span></div>
+            <div class="search-wrap"><span>⌕</span><input type="search" id="dictionarySearch" placeholder="Search a term or its meaning..."><kbd>SEARCH</kbd></div>
+            <div class="dictionary-list" id="dictionaryList"></div>
+          </div>
+        </section>
+
+        <!-- CHALLENGES -->
+        <section class="view" id="view-challenges">
+          <div class="page-intro"><div class="eyebrow">PRACTICAL TRAINING / 05</div><h1>SKILL <em>CHALLENGES</em></h1><p>Small missions to help you practice what you have learned.</p></div>
+          <div class="challenge-grid">
+            <article class="challenge-card"><div class="challenge-top"><span class="challenge-id">CHALLENGE / 001</span><span class="difficulty">BEGINNER</span></div><div class="challenge-icon">⌁</div><h3>DECODE THE SIGNAL</h3><p>Translate a short Morse message into readable text.</p><div class="challenge-task"><span>MISSION TASK</span><strong>.... .. / .... .--</strong><small>Hint: Two short words.</small></div><button class="outline-btn challenge-toggle" data-answer="HI HW">REVEAL ANSWER +</button><p class="challenge-answer hidden">ANSWER: HI HW</p></article>
+            <article class="challenge-card"><div class="challenge-top"><span class="challenge-id">CHALLENGE / 002</span><span class="difficulty">BEGINNER</span></div><div class="challenge-icon">▤</div><h3>SCOUT KNOWLEDGE</h3><p>Test your memory with a quick knowledge question.</p><div class="challenge-task"><span>MISSION TASK</span><strong>What does HW stand for?</strong><small>Think before revealing the answer.</small></div><button class="outline-btn challenge-toggle" data-answer="Hizbul Wathan">REVEAL ANSWER +</button><p class="challenge-answer hidden">ANSWER: HIZBUL WATHAN</p></article>
+            <article class="challenge-card"><div class="challenge-top"><span class="challenge-id">CHALLENGE / 003</span><span class="difficulty">PRACTICE</span></div><div class="challenge-icon">⚑</div><h3>VISUAL SIGNAL</h3><p>Practice identifying semaphore letters using a trusted chart.</p><div class="challenge-task"><span>MISSION TASK</span><strong>Learn 5 semaphore letters</strong><small>Practice with a partner and check each signal.</small></div><button class="outline-btn challenge-toggle" data-answer="Practice A, B, C, D, and E using the standard semaphore chart.">REVEAL TASK NOTE +</button><p class="challenge-answer hidden">Practice A, B, C, D, and E using the standard semaphore chart.</p></article>
+          </div>
+          <div class="notice-strip"><span class="notice-mark">!</span><p><strong>TRAINING REMINDER</strong> — Practice with a partner, use reliable learning references, and ask your instructor when unsure.</p><span class="notice-code">END / 05</span></div>
+        </section>
+
+        <footer class="main-footer"><span>© 2026 SCOUT ACADEMY · DEWAN KERABAT</span><span>LEARN · PRACTICE · LEAD</span></footer>
+      </div>
+    </main>
+  </div>
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+  <script src="scout-academy.js"></script>
+</body>
+</html>
