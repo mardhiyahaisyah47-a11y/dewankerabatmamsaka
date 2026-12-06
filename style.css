@@ -4206,3 +4206,37 @@ p {
   }
 }
 
+/* TOMBOL UTAMA SCOUT ACADEMY */
+.scout-academy-btn {
+  display: flex;
+  width: fit-content;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  padding: 19px 30px;
+  margin: 25px 0;
+  background: linear-gradient(135deg, #526b3e, #82965b);
+  border: 2px solid #d1b56e;
+  color: #fff;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  box-shadow: 0 8px 22px #34442f35;
+  transition: .3s ease;
+}
+
+.scout-academy-btn:hover {
+  transform: translateY(-5px);
+  background: #344b2e;
+  box-shadow: 0 12px 28px #34442f55;
+}
+
+@media(max-width:540px) {
+  .scout-academy-btn {
+    width: 100%;
+    padding: 17px;
+    font-size: 12px;
+  }
+}
+
