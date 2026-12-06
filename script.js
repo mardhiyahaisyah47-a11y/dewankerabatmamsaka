@@ -253,7 +253,7 @@ const galleryData = {
         title: "Latihan Semaphore"
       },
          {
-        src: "rakerrr.jpg",
+        src: "rakerrrr.jpg",
         title: "Rapat Kerja Pimpinan"
       },
       {
