@@ -52,3 +52,131 @@
   color: #35452e;
   font-weight: bold;
 }
+
+/* SCOUT ACADEMY — BRIGHT MILITARY THEME */
+:root {
+  --bg: #e9eddf;
+  --panel: #f8f8ef;
+  --panel2: #e8eddd;
+  --line: #cbd3bd;
+  --olive: #68794c;
+  --gold: #a17b32;
+  --cream: #343e2d;
+  --muted: #68735f;
+  --white: #303b2b;
+  --red: #b75e4b;
+  --green: #668354;
+}
+
+body {
+  background: var(--bg);
+  color: var(--white);
+}
+
+.sidebar {
+  background: #34442f;
+  border-color: #526346;
+  color: #fff;
+}
+
+.brand,
+.brand-copy strong,
+.nav-link {
+  color: #f5f3e8;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  background: #526747;
+  color: #fff;
+}
+
+.topbar {
+  background: #f8f8ef;
+  border-color: var(--line);
+}
+
+.breadcrumb,
+.top-date {
+  color: #65735c;
+}
+
+.breadcrumb strong {
+  color: #34442f;
+}
+
+.hero-panel {
+  background: linear-gradient(110deg, #637c4e, #819365);
+  border-color: #a6b68b;
+}
+
+.hero-copy p {
+  color: #f1f2e7;
+}
+
+.panel,
+.stat-card,
+.challenge-card {
+  background: #f8f8ef;
+  border-color: var(--line);
+}
+
+.module-card {
+  background: #eef1e5;
+  border-color: var(--line);
+  color: #34442f;
+}
+
+.module-card:hover {
+  background: #dfe8d2;
+  border-color: var(--gold);
+}
+
+.panel textarea,
+.result-box,
+.search-wrap,
+.letter-detail,
+.dictionary-item,
+.challenge-task,
+.answer-option {
+  background: #eef1e5;
+  color: #34442f;
+  border-color: #cbd3bd;
+}
+
+.panel textarea,
+.search-wrap input {
+  color: #34442f;
+}
+
+.panel p,
+.muted,
+.helper-text,
+.module-desc,
+.dictionary-item p,
+.challenge-card > p {
+  color: #65705d;
+}
+
+.tip-box {
+  background: #e4ead8;
+  border-color: var(--gold);
+}
+
+.tip-box p {
+  color: #46543c;
+}
+
+.answer-option {
+  color: #34442f;
+}
+
+.answer-option:hover,
+.answer-option.selected {
+  background: #dce6cf;
+}
+
+.main-footer {
+  border-color: var(--line);
+  color: #68735f;
+}
