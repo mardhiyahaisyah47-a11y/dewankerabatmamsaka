@@ -67,18 +67,67 @@ document.getElementById("copyMorse").addEventListener("click", async () => {
 document.getElementById("morseTable").innerHTML = Object.entries(morseMap).slice(0,36).map(([letter,code])=>`<div class="morse-cell"><span>${letter}</span><b>${code}</b></div>`).join("");
 
 // SEMAPHORE PRACTICE
+
+// SEMAPHORE INTERAKTIF
 const semaphoreLetters = document.getElementById("semaphoreLetters");
 const semaphoreDetail = document.getElementById("semaphoreDetail");
+
+const leftArm = document.querySelector(".arm-left");
+const rightArm = document.querySelector(".arm-right");
+
+// Pindahkan bendera ke ujung masing-masing tangan
+leftArm.appendChild(document.querySelector(".flag-left"));
+rightArm.appendChild(document.querySelector(".flag-right"));
+
+// Sudut CSS: 0=kanan, 90=bawah, 180=kiri, 270=atas
+const semaphoreMap = {
+  A:[135,90], B:[180,90], C:[225,90], D:[270,90],
+  E:[90,315], F:[90,0], G:[90,45], H:[180,135],
+  I:[225,135], J:[270,0], K:[135,270], L:[135,315],
+  M:[135,0], N:[135,45], O:[180,225], P:[180,270],
+  Q:[180,315], R:[180,0], S:[180,45], T:[225,270],
+  U:[225,315], V:[270,45], W:[315,0], X:[315,45],
+  Y:[225,0], Z:[0,45]
+};
+
+const arahBendera = {
+  0:"kanan",
+  45:"kanan bawah",
+  90:"bawah",
+  135:"kiri bawah",
+  180:"kiri",
+  225:"kiri atas",
+  270:"atas",
+  315:"kanan atas"
+};
+
 "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("").forEach(letter => {
   const button = document.createElement("button");
-  button.type = "button"; button.textContent = letter;
+  button.type = "button";
+  button.textContent = letter;
+
   button.addEventListener("click", () => {
-    semaphoreLetters.querySelectorAll("button").forEach(b=>b.classList.remove("selected"));
+    semaphoreLetters.querySelectorAll("button")
+      .forEach(b => b.classList.remove("selected"));
+
     button.classList.add("selected");
-    semaphoreDetail.innerHTML = `<span class="detail-label">SELECTED LETTER</span><strong>${letter}</strong><p>Find the standard semaphore flag position for letter ${letter} on your semaphore chart, then practice signaling it with a partner.</p>`;
+
+    const [leftAngle, rightAngle] = semaphoreMap[letter];
+
+    leftArm.style.transform = `rotate(${leftAngle}deg)`;
+    rightArm.style.transform = `rotate(${rightAngle}deg)`;
+
+    semaphoreDetail.innerHTML = `
+      <span class="detail-label">HURUF YANG DIPILIH</span>
+      <strong>${letter}</strong>
+      <p>Bendera kiri: ${arahBendera[leftAngle]}.</p>
+      <p>Bendera kanan: ${arahBendera[rightAngle]}.</p>
+    `;
   });
+
   semaphoreLetters.appendChild(button);
 });
+
 
 // QUIZ
 const questions = [
