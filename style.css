@@ -4239,4 +4239,129 @@ p {
     font-size: 12px;
   }
 }
+/* SCOUT ACADEMY INVITATION */
 
+.academy-invitation {
+    position: relative;
+    width: 100%;
+    padding: 75px 25px;
+    margin: 60px auto;
+    overflow: hidden;
+    text-align: center;
+    background:
+        linear-gradient(135deg, #344b35, #65794c);
+    border-top: 3px solid #c6ad70;
+    border-bottom: 3px solid #c6ad70;
+}
+
+.academy-content {
+    max-width: 750px;
+    margin: auto;
+    position: relative;
+    z-index: 2;
+}
+
+.academy-label {
+    display: inline-block;
+    color: #e4d39e;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 22px;
+}
+
+.academy-content h2 {
+    color: #fff9e9;
+    font-size: clamp(35px, 6vw, 65px);
+    font-weight: 900;
+    letter-spacing: 5px;
+    margin: 0;
+}
+
+.academy-content h3 {
+    color: #e4d39e;
+    font-size: 16px;
+    letter-spacing: 2px;
+    margin-top: 12px;
+}
+
+.academy-content p {
+    color: #edf0e5;
+    font-size: 14px;
+    line-height: 1.8;
+    max-width: 560px;
+    margin: 20px auto;
+}
+
+.academy-features {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 28px 0;
+}
+
+.academy-features span {
+    color: #f4e8c2;
+    border: 1px solid #c6ad70;
+    padding: 9px 13px;
+    font-size: 10px;
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+.scout-academy-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 17px 32px;
+    margin: 10px auto 18px;
+    background: #d7c58c;
+    color: #344b35;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    transition: .3s ease;
+}
+
+.scout-academy-btn span {
+    font-size: 22px;
+    transition: .3s ease;
+}
+
+.scout-academy-btn:hover {
+    background: #fff5d9;
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px #17261966;
+}
+
+.scout-academy-btn:hover span {
+    transform: translateX(7px);
+}
+
+.academy-content small {
+    display: block;
+    color: #d4ddce;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+@media (max-width: 600px) {
+    .academy-invitation {
+        padding: 55px 18px;
+    }
+
+    .academy-content h2 {
+        letter-spacing: 2px;
+    }
+
+    .academy-content h3 {
+        font-size: 12px;
+    }
+
+    .academy-features span {
+        font-size: 9px;
+    }
+}
